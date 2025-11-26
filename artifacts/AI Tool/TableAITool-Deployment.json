@@ -1,0 +1,125 @@
+{
+	"id": "76581609-0dc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:10:28.286Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"entityId": "b1c941db-0592-ef11-8474-000d3ab844f9",
+		"operations": {
+			"C": {
+				"enabled": false,
+				"name": "Create",
+				"description": "Insert new records"
+			},
+			"D": {
+				"enabled": false,
+				"name": "Delete",
+				"description": "Remove records"
+			},
+			"R": {
+				"enabled": true,
+				"name": "Read",
+				"description": "Query and view records",
+				"fields": [
+					{
+						"fieldName": "id",
+						"fieldType": "uuid",
+						"isUnique": true,
+						"isNullable": false,
+						"generationStrategy": "uuid",
+						"included": true
+					},
+					{
+						"fieldName": "createdAt",
+						"fieldType": "bigint",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "createdBy",
+						"fieldType": "text",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "updatedAt",
+						"fieldType": "bigint",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"fieldName": "updatedBy",
+						"fieldType": "text",
+						"isNullable": false,
+						"included": true
+					},
+					{
+						"id": "1826297a-8562-4236-b7f3-88ce4e20ae2a",
+						"fieldName": "Code",
+						"fieldType": "text",
+						"isUnique": false,
+						"isNullable": true,
+						"description": "City code",
+						"included": true
+					},
+					{
+						"id": "e2fb15da-664a-4e5c-f086-6e112f1757d0",
+						"fieldName": "City",
+						"fieldType": "text",
+						"isUnique": false,
+						"isNullable": true,
+						"description": "Name of the City",
+						"included": true
+					},
+					{
+						"id": "0ee794d6-1ab1-4ce7-f8be-d30ddae02a9c",
+						"fieldName": "Population",
+						"fieldType": "integer",
+						"isUnique": false,
+						"isNullable": true,
+						"included": true
+					}
+				]
+			},
+			"U": {
+				"enabled": false,
+				"name": "Update",
+				"description": "Modify existing records",
+				"fields": [
+					{
+						"id": "1826297a-8562-4236-b7f3-88ce4e20ae2a",
+						"fieldName": "Code",
+						"fieldType": "text",
+						"isUnique": false,
+						"isNullable": true,
+						"description": "City code",
+						"included": false
+					},
+					{
+						"id": "e2fb15da-664a-4e5c-f086-6e112f1757d0",
+						"fieldName": "City",
+						"fieldType": "text",
+						"isUnique": false,
+						"isNullable": true,
+						"description": "Name of the City",
+						"included": false
+					},
+					{
+						"id": "0ee794d6-1ab1-4ce7-f8be-d30ddae02a9c",
+						"fieldName": "Population",
+						"fieldType": "integer",
+						"isUnique": false,
+						"isNullable": true,
+						"included": false
+					}
+				]
+			}
+		}
+	},
+	"name": "TableAITool-Deployment",
+	"ver": "25.11.24.0810",
+	"version": null,
+	"description": "Get cities from the table",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "TABLE",
+	"prompt": "Get cities from the table"
+}

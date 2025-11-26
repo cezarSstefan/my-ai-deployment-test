@@ -1,0 +1,15 @@
+{
+	"id": "da427e29-0dc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:11:22.656Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"templateId": "6d021426-20b0-f011-8e61-000d3a67c71e"
+	},
+	"name": "EmailAITool-Deployment",
+	"ver": "25.11.24.0811",
+	"version": null,
+	"description": "Send an email to the user",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "EMAIL",
+	"prompt": "Send an email to the user"
+}

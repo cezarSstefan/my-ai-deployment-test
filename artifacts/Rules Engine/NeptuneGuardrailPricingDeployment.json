@@ -1,0 +1,40 @@
+{
+	"id": "3d9acc55-4cab-f011-8e61-000d3ab674a1",
+	"createdAt": "2025-11-18T14:54:04.490Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"interface": [
+		{
+			"id": "e6eb4af3-a6ad-4ef6-a2b4-9bfc704d72a2",
+			"parent": "",
+			"name": "content",
+			"objectType": "string",
+			"description": ""
+		},
+		{
+			"id": "5054984a-6ba7-4b42-bd20-64344ebf3721",
+			"parent": "",
+			"name": "username",
+			"objectType": "string",
+			"description": ""
+		}
+	],
+	"rules": [
+		{
+			"id": "0b360722-c080-4259-c90a-c49d20b355f0",
+			"result": "deny",
+			"items": [
+				{
+					"id": "23715e63-2802-40ed-b285-1ef88799f74e",
+					"field": "e6eb4af3-a6ad-4ef6-a2b4-9bfc704d72a2",
+					"operator": "regex",
+					"value": "\\b[Pp][Rr][Ii][Cc](?:[Ee]|[Ee][Ss]|[Ii][Nn][Gg])\\b"
+				}
+			]
+		}
+	],
+	"name": "NeptuneGuardrailPricingDeployment",
+	"description": "",
+	"ver": "25.11.24.0816",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"roles": []
+}

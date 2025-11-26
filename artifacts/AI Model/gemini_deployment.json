@@ -1,0 +1,21 @@
+{
+	"id": "f0762007-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:03:15.510Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"apiKey": "a424e6db90794efad33cc7c5d201a1c868fac695afe77ea973a02900034a2e3da17ff52cf41899",
+		"baseURL": "https://generativelanguage.googleapis.com/v1beta",
+		"model": "gemini-2.5-flash",
+		"accessKeyId": "",
+		"secretAccessKey": ""
+	},
+	"name": "gemini_deployment",
+	"type": "google",
+	"ver": "25.11.24.0803",
+	"version": null,
+	"description": null,
+	"inputType": "text",
+	"outputType": "text",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"roles": []
+}

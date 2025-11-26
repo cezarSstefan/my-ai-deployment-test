@@ -1,0 +1,15 @@
+{
+	"id": "25862d4c-0dc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:12:20.850Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"pdfId": "92e902b4-acc3-f011-8194-000d3ab36af7"
+	},
+	"name": "PDFAITool-Deployment",
+	"ver": "25.11.24.0812",
+	"version": null,
+	"description": "Generate a PDF based on the PDF Template",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "PDF",
+	"prompt": "Generate a PDF based on the PDF Template"
+}

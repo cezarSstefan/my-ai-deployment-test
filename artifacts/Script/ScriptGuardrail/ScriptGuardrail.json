@@ -1,0 +1,26 @@
+{
+	"id": "ade7bc15-0ec9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:17:58.996Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "ScriptGuardrail",
+	"ver": "25.11.24.0818",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": false,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "fa029daf-0cc9-f011-8195-7ced8d3fa91a",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"jsscriptGroupObj": {
+		"id": "fa029daf-0cc9-f011-8195-7ced8d3fa91a",
+		"name": "MyAIProject",
+		"ver": "25.11.24.0818"
+	}
+}

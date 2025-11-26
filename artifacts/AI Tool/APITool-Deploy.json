@@ -1,0 +1,16 @@
+{
+	"id": "936e1048-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:05:04.466Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"apiId": "65f06e92-1dd3-ef11-88d0-000d3ab39f9e",
+		"operationId": "49355C56-E793-4346-901D-467F99660F45"
+	},
+	"name": "APITool-Deploy",
+	"ver": "25.11.24.0805",
+	"version": null,
+	"description": "Fetch StarWars films",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "API",
+	"prompt": "Fetch StarWars films"
+}

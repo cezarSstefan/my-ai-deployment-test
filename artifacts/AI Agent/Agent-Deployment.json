@@ -1,0 +1,97 @@
+{
+	"id": "5c4a8c1d-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:03:53.153Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"modelConfig": {
+			"response_format": "text",
+			"temperature": 1,
+			"schema": {}
+		},
+		"vectorConfig": {
+			"k": 1,
+			"threshold": 0.8
+		},
+		"onlyMetadata": false,
+		"provider": {},
+		"maxSteps": 4
+	},
+	"name": "Agent-Deployment",
+	"ver": "25.11.24.0818",
+	"version": null,
+	"description": null,
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"model": "f0762007-0cc9-f011-8195-7ced8d3fa91a",
+	"localMCPConnections": [],
+	"remoteMCPConnections": [],
+	"roles": [],
+	"tools": [
+		{
+			"id": "da427e29-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "EmailAITool-Deployment",
+			"ver": "25.11.24.0811"
+		},
+		{
+			"id": "a063ff7b-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "ScriptAITool-Deployment",
+			"ver": "25.11.24.0809"
+		},
+		{
+			"id": "76581609-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "TableAITool-Deployment",
+			"ver": "25.11.24.0810"
+		},
+		{
+			"id": "58a0aae9-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "WebSearchAITool-Deployment",
+			"ver": "25.11.24.0809"
+		},
+		{
+			"id": "25862d4c-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "PDFAITool-Deployment",
+			"ver": "25.11.24.0812"
+		}
+	],
+	"tableSources": [],
+	"outputGuardrailsMap": [
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "9AA4AF08-0EC9-F011-8195-7CED8D3FA91A",
+			"position": 2
+		},
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "E30B2FF1-0DC9-F011-8195-7CED8D3FA91A",
+			"position": 1
+		},
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "A8D3ECC4-0DC9-F011-8195-7CED8D3FA91A",
+			"position": 0
+		}
+	],
+	"inputGuardrailsMap": [
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "9AA4AF08-0EC9-F011-8195-7CED8D3FA91A",
+			"position": 2
+		},
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "E30B2FF1-0DC9-F011-8195-7CED8D3FA91A",
+			"position": 1
+		},
+		{
+			"agentID": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrailID": "A8D3ECC4-0DC9-F011-8195-7CED8D3FA91A",
+			"position": 0
+		}
+	],
+	"prompts": [
+		{
+			"id": "89f27724-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "89F27724-0CC9-F011-8195-7CED8D3FA91A",
+			"ver": "25.11.24.0804"
+		}
+	]
+}

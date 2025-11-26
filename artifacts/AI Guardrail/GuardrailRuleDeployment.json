@@ -1,0 +1,16 @@
+{
+	"id": "a8d3ecc4-0dc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:15:43.446Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {},
+	"name": "GuardrailRuleDeployment",
+	"ver": "25.11.24.0815",
+	"version": null,
+	"description": null,
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"model": null,
+	"script": null,
+	"rulesengine": "3d9acc55-4cab-f011-8e61-000d3ab674a1",
+	"type": "rule_based",
+	"prompts": []
+}

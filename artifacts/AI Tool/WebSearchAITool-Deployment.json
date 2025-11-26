@@ -1,0 +1,23 @@
+{
+	"id": "58a0aae9-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:09:35.580Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"numResults": 6,
+		"context": true,
+		"maxCharactersContext": 200,
+		"summary": true,
+		"text": true,
+		"maxCharactersText": 200,
+		"includeDomains": [
+			"neptune-software.com"
+		]
+	},
+	"name": "WebSearchAITool-Deployment",
+	"ver": "25.11.24.0809",
+	"version": null,
+	"description": "Search the web",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "WEBSEARCH",
+	"prompt": "Search the web"
+}

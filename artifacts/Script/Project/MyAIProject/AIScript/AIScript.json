@@ -1,0 +1,21 @@
+{
+	"id": "fc029daf-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:08:06.750Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"globalScripts": [],
+	"externalModules": [],
+	"entitySets": [],
+	"agents": [],
+	"apis": [],
+	"name": "AIScript",
+	"ver": "25.11.24.0808",
+	"description": null,
+	"folder": "",
+	"content": "file:///content.js",
+	"useAsGlobalScript": false,
+	"lastRunSuccessful": true,
+	"isTypescript": false,
+	"language": "javascript",
+	"jsscriptGroup": "fa029daf-0cc9-f011-8195-7ced8d3fa91a",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a"
+}

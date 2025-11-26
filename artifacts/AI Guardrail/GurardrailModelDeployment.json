@@ -1,0 +1,22 @@
+{
+	"id": "e30b2ff1-0dc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:16:57.710Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {},
+	"name": "GurardrailModelDeployment",
+	"ver": "25.11.24.0817",
+	"version": null,
+	"description": null,
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"model": "f0762007-0cc9-f011-8195-7ced8d3fa91a",
+	"script": null,
+	"rulesengine": null,
+	"type": "llm",
+	"prompts": [
+		{
+			"id": "e50b2ff1-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "E50B2FF1-0DC9-F011-8195-7CED8D3FA91A",
+			"ver": "25.11.24.0817"
+		}
+	]
+}

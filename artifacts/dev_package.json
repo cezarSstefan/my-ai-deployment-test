@@ -1,0 +1,185 @@
+{
+	"id": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:00:27.026Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"git": {
+		"remote": "https://github.com/cezarSstefan/my-ai-deployment-test",
+		"branch": "master"
+	},
+	"name": "Deployment-Test",
+	"description": null,
+	"ver": "25.11.26.1206",
+	"enableCICD": true,
+	"internalReadOnly": false,
+	"oeVersion": null,
+	"excludeTemplateFiles": false,
+	"roles": [],
+	"apps": [],
+	"api": [
+		{
+			"id": "65f06e92-1dd3-ef11-88d0-000d3ab39f9e",
+			"name": "SWAPI",
+			"description": "Star Wars API",
+			"apiGroup": null
+		}
+	],
+	"odataSource": [],
+	"odataMock": [],
+	"dictionary": [
+		{
+			"id": "b1c941db-0592-ef11-8474-000d3ab844f9",
+			"name": "cities",
+			"description": ""
+		}
+	],
+	"jsclass": [
+		{
+			"id": "fc029daf-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "AIScript",
+			"description": null
+		},
+		{
+			"id": "ade7bc15-0ec9-f011-8195-7ced8d3fa91a",
+			"name": "ScriptGuardrail",
+			"description": null
+		}
+	],
+	"jsscript_group": [
+		{
+			"id": "fa029daf-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "MyAIProject",
+			"description": ""
+		}
+	],
+	"theme": [],
+	"theme_generator": [],
+	"pdf": [
+		{
+			"id": "92e902b4-acc3-f011-8194-000d3ab36af7",
+			"application": "pdfintefacetest",
+			"description": "PDF Template used for generating the new sales orders."
+		}
+	],
+	"rulesengine": [
+		{
+			"id": "3d9acc55-4cab-f011-8e61-000d3ab674a1",
+			"name": "NeptuneGuardrailPricingDeployment",
+			"description": ""
+		}
+	],
+	"reports": [],
+	"api_authentication": [],
+	"api_group": [],
+	"tile": [],
+	"tile_layout": [],
+	"category": [],
+	"tilegroup_layout": [],
+	"launchpad": [],
+	"launchpad_layout": [],
+	"certificates": [],
+	"role": [],
+	"systems": [],
+	"doc": [],
+	"wf_notifications": [
+		{
+			"id": "6d021426-20b0-f011-8e61-000d3a67c71e",
+			"name": "AI-Email-Template",
+			"description": "{=subject}"
+		}
+	],
+	"department": [],
+	"script_scheduler": [],
+	"wf_definition": [],
+	"connector": [],
+	"i18n": [],
+	"events": [],
+	"code_snippets": [],
+	"wf_determination": [],
+	"wf_taskaction": [],
+	"theme_ui5": [],
+	"webapp": [],
+	"ui5_control": [],
+	"ai_agent": [
+		{
+			"id": "5c4a8c1d-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "Agent-Deployment",
+			"description": null
+		}
+	],
+	"ai_model": [
+		{
+			"id": "f0762007-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "gemini_deployment",
+			"description": null
+		}
+	],
+	"ai_prompt": [
+		{
+			"id": "e50b2ff1-0dc9-f011-8195-7ced8d3fa91a",
+			"agent": null,
+			"guardrail": "E30B2FF1-0DC9-F011-8195-7CED8D3FA91A",
+			"name": "E50B2FF1-0DC9-F011-8195-7CED8D3FA91A"
+		},
+		{
+			"id": "89f27724-0cc9-f011-8195-7ced8d3fa91a",
+			"agent": "5C4A8C1D-0CC9-F011-8195-7CED8D3FA91A",
+			"guardrail": null,
+			"name": "89F27724-0CC9-F011-8195-7CED8D3FA91A"
+		}
+	],
+	"ai_tool": [
+		{
+			"id": "da427e29-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "EmailAITool-Deployment",
+			"description": "Send an email to the user"
+		},
+		{
+			"id": "a063ff7b-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "ScriptAITool-Deployment",
+			"description": [
+				"==OBJECT STRING==",
+				"Get the script response and return it to the user.",
+				"The script calculates the days until Christmas."
+			]
+		},
+		{
+			"id": "936e1048-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "APITool-Deploy",
+			"description": "Fetch StarWars films"
+		},
+		{
+			"id": "76581609-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "TableAITool-Deployment",
+			"description": "Get cities from the table"
+		},
+		{
+			"id": "58a0aae9-0cc9-f011-8195-7ced8d3fa91a",
+			"name": "WebSearchAITool-Deployment",
+			"description": "Search the web"
+		},
+		{
+			"id": "25862d4c-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "PDFAITool-Deployment",
+			"description": "Generate a PDF based on the PDF Template"
+		}
+	],
+	"ai_guardrail": [
+		{
+			"id": "e30b2ff1-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "GurardrailModelDeployment",
+			"description": null
+		},
+		{
+			"id": "a8d3ecc4-0dc9-f011-8195-7ced8d3fa91a",
+			"name": "GuardrailRuleDeployment",
+			"description": null
+		},
+		{
+			"id": "9aa4af08-0ec9-f011-8195-7ced8d3fa91a",
+			"name": "GuardrailScriptDeployment",
+			"description": null
+		}
+	],
+	"path_rewrite": [],
+	"vault": []
+}

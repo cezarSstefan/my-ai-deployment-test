@@ -1,0 +1,33 @@
+{
+	"id": "a063ff7b-0cc9-f011-8195-7ced8d3fa91a",
+	"createdAt": "2025-11-24T08:06:31.586Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"config": {
+		"serverScript": "fc029daf-0cc9-f011-8195-7ced8d3fa91a",
+		"parameters": {
+			"test1": {
+				"description": "this is a description for a parameter",
+				"type": "string"
+			},
+			"test2": {
+				"description": "this is a description for a parameter",
+				"type": "string"
+			}
+		}
+	},
+	"name": "ScriptAITool-Deployment",
+	"ver": "25.11.24.0809",
+	"version": null,
+	"description": [
+		"==OBJECT STRING==",
+		"Get the script response and return it to the user.",
+		"The script calculates the days until Christmas."
+	],
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"type": "SCRIPT",
+	"prompt": [
+		"==OBJECT STRING==",
+		"Get the script response and return it to the user.",
+		"The script calculates the days until Christmas."
+	]
+}

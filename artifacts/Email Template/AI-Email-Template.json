@@ -1,0 +1,13 @@
+{
+	"id": "6d021426-20b0-f011-8e61-000d3a67c71e",
+	"createdAt": "2025-10-23T14:54:18.316Z",
+	"createdBy": "cezar.strugariu@neptune-software.com",
+	"translation": null,
+	"name": "AI-Email-Template",
+	"description": "{=subject}",
+	"content": "<p> </p><p>Hello {=name},</p><p> </p><div style=\"margin: 16px 0;\">      {=content}    </div><p> </p><p>If you have any questions, feel free to reach out to us.</p><p> </p><p style=\"margin-top: 24px;\">Best regards,<br>    <strong>The Neptune Team</strong></p><p> </p>",
+	"ver": "25.11.24.0811",
+	"type": "template",
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"i18n": []
+}

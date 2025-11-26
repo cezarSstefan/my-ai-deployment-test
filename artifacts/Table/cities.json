@@ -1,0 +1,64 @@
+{
+	"id": "b1c941db-0592-ef11-8474-000d3ab844f9",
+	"createdAt": "2024-10-24T12:45:34.836Z",
+	"createdBy": "rommel@neptune-software.com",
+	"fields": [
+		{
+			"id": "1826297a-8562-4236-b7f3-88ce4e20ae2a",
+			"fieldName": "Code",
+			"fieldType": "text",
+			"isUnique": false,
+			"isNullable": true,
+			"description": "City code"
+		},
+		{
+			"id": "e2fb15da-664a-4e5c-f086-6e112f1757d0",
+			"fieldName": "City",
+			"fieldType": "text",
+			"isUnique": false,
+			"isNullable": true,
+			"description": "Name of the City"
+		},
+		{
+			"id": "0ee794d6-1ab1-4ce7-f8be-d30ddae02a9c",
+			"fieldName": "Population",
+			"fieldType": "integer",
+			"isUnique": false,
+			"isNullable": true
+		},
+		{
+			"fieldName": "rowVector",
+			"fieldType": "vector",
+			"id": "a7de8ed5-7a52-4c08-e2b1-fe9d8baf7f37",
+			"isNullable": true,
+			"isUnique": false,
+			"length": 768
+		}
+	],
+	"indices": [],
+	"foreignKeys": [],
+	"vectorStoreConfig": {
+		"useVectorizer": true,
+		"embeddingModel": "93E6DC3A-71C0-F011-8194-000D3AB39590",
+		"embeddingModelBefore": null,
+		"vectorizerColumns": [
+			"Code"
+		],
+		"vectorColumn": "rowVector"
+	},
+	"name": "cities",
+	"description": "",
+	"ver": "25.11.26.1202",
+	"enableAudit": true,
+	"includeDataInPackage": false,
+	"package": "b06cb6a2-0bc9-f011-8195-7ced8d3fa91a",
+	"generationStrategy": null,
+	"rolesRead": [
+		{
+			"id": "80b5ca71-518a-ef11-8474-000d3ab844f9",
+			"name": "Admin",
+			"ver": "25.10.23.1438"
+		}
+	],
+	"rolesWrite": []
+}
